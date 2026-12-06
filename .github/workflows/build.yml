@@ -8,10 +8,6 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: handy-compress-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
   desktop:
     name: ${{ matrix.label }}
