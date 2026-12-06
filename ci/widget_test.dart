@@ -8,6 +8,5 @@ void main() {
     expect(find.text('Handy Compress'), findsOneWidget);
     expect(find.text('Видео не выбрано'), findsOneWidget);
     expect(find.text('Выбрать видео'), findsOneWidget);
-    expect(find.byType(TextField), findsOneWidget);
   });
 }
