@@ -44,8 +44,8 @@ jobs:
       - name: Restore application source
         working-directory: .
         run: python -c "import zipfile; zipfile.ZipFile('handy-compress-source.zip').extractall('.')"
-      - name: Apply widget-test scrolling fix
-        run: python -c "from pathlib import Path; Path('test/widget_test.dart').write_text(Path('../ci/widget_test.dart').read_text(encoding='utf-8'), encoding='utf-8')"
+      - name: Apply CI compatibility fixes
+        run: python -c "from pathlib import Path; Path('test/widget_test.dart').write_text(Path('../ci/widget_test.dart').read_text(encoding='utf-8'), encoding='utf-8'); Path('tool/bootstrap_platforms.py').write_text(Path('../ci/bootstrap_platforms.py').read_text(encoding='utf-8'), encoding='utf-8')"
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
@@ -93,8 +93,8 @@ jobs:
       - name: Restore application source
         working-directory: .
         run: python -c "import zipfile; zipfile.ZipFile('handy-compress-source.zip').extractall('.')"
-      - name: Apply widget-test scrolling fix
-        run: python -c "from pathlib import Path; Path('test/widget_test.dart').write_text(Path('../ci/widget_test.dart').read_text(encoding='utf-8'), encoding='utf-8')"
+      - name: Apply CI compatibility fixes
+        run: python -c "from pathlib import Path; Path('test/widget_test.dart').write_text(Path('../ci/widget_test.dart').read_text(encoding='utf-8'), encoding='utf-8'); Path('tool/bootstrap_platforms.py').write_text(Path('../ci/bootstrap_platforms.py').read_text(encoding='utf-8'), encoding='utf-8')"
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
@@ -132,8 +132,8 @@ jobs:
       - name: Restore application source
         working-directory: .
         run: python -c "import zipfile; zipfile.ZipFile('handy-compress-source.zip').extractall('.')"
-      - name: Apply widget-test scrolling fix
-        run: python -c "from pathlib import Path; Path('test/widget_test.dart').write_text(Path('../ci/widget_test.dart').read_text(encoding='utf-8'), encoding='utf-8')"
+      - name: Apply CI compatibility fixes
+        run: python -c "from pathlib import Path; Path('test/widget_test.dart').write_text(Path('../ci/widget_test.dart').read_text(encoding='utf-8'), encoding='utf-8'); Path('tool/bootstrap_platforms.py').write_text(Path('../ci/bootstrap_platforms.py').read_text(encoding='utf-8'), encoding='utf-8')"
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
