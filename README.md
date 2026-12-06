@@ -29,3 +29,6 @@ Requires Flutter stable, plus the platform's native build tools. Desktop package
 ## Licensing
 
 The Handy Compress application source is MIT licensed. Third-party FFmpeg/x264 components retain their upstream licensing; build notices are packaged with desktop downloads.
+
+
+Build workflow is registered on the default branch and builds this branch for release.
