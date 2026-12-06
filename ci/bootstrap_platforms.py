@@ -56,6 +56,7 @@ def patch_android() -> None:
                 marker + "\n    implementation(\"androidx.media3:media3-transformer:1.11.1\")",
                 1,
             )
+    content = content.replace("compileSdk = flutter.compileSdkVersion", "compileSdk = 36")
     content = content.replace("minSdk = flutter.minSdkVersion", "minSdk = 23")
     gradle.write_text(content, encoding="utf-8")
 
